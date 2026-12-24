@@ -1,16 +1,35 @@
-## Hi there 👋
+# Olá, eu sou Guilherme Sizernando! 👋
 
-<!--
-**gsguilherme125-cloud/gsguilherme125-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Análise e Desenvolvimento de Sistemas
 
-Here are some ideas to get you started:
+💻 Desenvolvimento de software, inteligência artificial generativa e automação de processos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mim
+
+Sou apaixonado por tecnologia e pelo desenvolvimento de soluções para problemas reais. Utilizo programação e inteligência artificial para criar sistemas, automatizar processos e melhorar a eficiência operacional.
+
+## Competências
+
+- Inteligência artificial generativa aplicada ao desenvolvimento
+- Engenharia de prompts
+- Desenvolvimento de sistemas web
+- Automação de processos empresariais
+- Banco de dados e tratamento de informações
+- Análise de requisitos e resolução de problemas
+
+## Tecnologias
+
+- Java | Kotlin | JavaScript
+- HTML | CSS | SQL
+- Google Apps Script | Firebase
+- Excel | Google Sheets
+
+## Projetos
+
+- Sistema de gestão de telefonia corporativa
+- Automação e consolidação de bases de dados
+- Soluções de controle administrativo
+
+## Objetivos profissionais
+
+Aprofundar meus conhecimentos em inteligência artificial e engenharia de software, desenvolvendo soluções tecnológicas eficientes para desafios reais.
